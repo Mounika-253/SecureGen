@@ -196,3 +196,4 @@ if __name__ == "__main__":
         port=8001,
         reload=False
     )
+# SecureGen GitHub Actions integration test
